@@ -1,0 +1,4 @@
+class TaskService:
+    def get_all_tasks(self):
+        # Logic to retrieve all tasks
+        pass
